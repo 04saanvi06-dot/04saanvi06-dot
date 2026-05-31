@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Saanvi 👋
 
-<!--
-**04saanvi06-dot/04saanvi06-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSIT Student at REVA University
 
-Here are some ideas to get you started:
+💻 Programming Languages:
+- C
+- C++
+- Java
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 Certifications:
+- NPTEL: Introduction to Graphic Design
+- Computer Architecture
+- Python for Beginners
+
+🌱 Currently Learning:
+- Data Structures
+- Web Development
+- Database Management Systems
+
+🚀 Looking for Internship Opportunities
+
+📫 Email:
+04saanvi06@gmail.com
